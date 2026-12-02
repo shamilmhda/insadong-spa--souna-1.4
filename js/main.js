@@ -31,8 +31,48 @@
   $$('[data-pay]').forEach(function (b) { b.addEventListener('click', function () { state.pay = b.dataset.pay; render(); }); });
 
   // Mobile menu
-  var mb = $('.menu-btn'), nav = $('.bar nav');
-  if (mb && nav) mb.addEventListener('click', function () { var o = nav.classList.toggle('open'); mb.setAttribute('aria-expanded', o); });
+  var head = $('.site-head'), mb = $('.menu-btn'), nav = $('.bar nav'), cta = $('.bar > .btn');
+  if (mb && nav) {
+    if (cta && !$('.nav-cta', nav)) {
+      var navCta = cta.cloneNode(true);
+      navCta.className = 'btn nav-cta';
+      nav.appendChild(navCta);
+    }
+    var page = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
+    $$('a', nav).forEach(function (a) {
+      if (!a.classList.contains('nav-cta') && !a.hasAttribute('aria-current')) {
+        var href = (a.getAttribute('href') || '').split('#')[0].toLowerCase();
+        if (href === page) a.setAttribute('aria-current', 'page');
+      }
+    });
+    function setMenu(open) {
+      nav.classList.toggle('open', open);
+      if (head) head.classList.toggle('menu-open', open);
+      document.body.classList.toggle('nav-open', open);
+      mb.setAttribute('aria-expanded', String(open));
+      mb.textContent = open ? 'Close' : 'Menu';
+    }
+    mb.addEventListener('click', function () {
+      setMenu(!nav.classList.contains('open'));
+    });
+    $$('a', nav).forEach(function (a) {
+      a.addEventListener('click', function () { setMenu(false); });
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && nav.classList.contains('open')) {
+        setMenu(false);
+        mb.focus();
+      }
+    });
+    document.addEventListener('click', function (e) {
+      if (nav.classList.contains('open') && head && !head.contains(e.target)) {
+        setMenu(false);
+      }
+    });
+    window.addEventListener('resize', function () {
+      if (window.innerWidth > 900 && nav.classList.contains('open')) setMenu(false);
+    });
+  }
 
   // Plan My Visit calculator (admission page)
   // Fields: adults, kids, entry (KRW), pkg (KRW), pkgQty, snacks (KRW), plus add-on checkboxes [data-krw]
