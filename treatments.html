@@ -9,12 +9,20 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Sans+KR:wght@400;500&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/styles.css">
+<link rel="canonical" href="https://insadong-spa-sauna.netlify.app/treatments">
+<meta name="theme-color" content="#FAF8F5">
+<meta property="og:title" content="Signature Treatments & Packages | Insadong Spa & Sauna">
+<meta property="og:description" content="Explore our signature spa packages including traditional Korean body scrubs, massages, and facials at Insadong Spa & Sauna.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://insadong-spa-sauna.netlify.app/treatments">
+<meta property="og:image" content="https://insadong-spa-sauna.netlify.app/assets/images/hero-stone-dome.jpeg">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
 
 <header class="site-head">
   <div class="bar">
-    <a class="logo" href="index.html"><b>Insadong Spa &amp; Sauna</b><span>인사동 한증막</span></a>
+    <a class="logo" href="index.html"><b>Insadong Spa &amp; Sauna</b><span lang="ko">인사동 한증막</span></a>
     <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" aria-label="Main">
       <a href="index.html">Home</a>
@@ -49,7 +57,7 @@
       </div>
 
       <div class="grid g4">
-        <article class="card feat"><span class="flag">Best Seller</span>
+        <article id="insadong-spa" class="card feat"><span class="flag">Best Seller</span>
           <div class="media"><img loading="lazy" decoding="async" src="assets/images/pkg-insadong-spa.jpg" alt="Insadong SPA Package - Full body scrub and massage treatment"></div>
           <div class="body">
             <h3>Insadong SPA Package</h3>
@@ -59,7 +67,7 @@
           </div>
         </article>
 
-        <article class="card">
+        <article id="massage-package" class="card">
           <div class="media"><img loading="lazy" decoding="async" src="assets/images/pkg-massage.jpg" alt="Massage Package - Back, foot, and facial relaxation"></div>
           <div class="body">
             <h3>Massage Package</h3>
@@ -69,17 +77,17 @@
           </div>
         </article>
 
-        <article class="card">
+        <article id="body-scrub-massage" class="card">
           <div class="media"><img loading="lazy" decoding="async" src="assets/images/pkg-scrub-massage.jpg" alt="Body Scrub Massage - Traditional exfoliation and oil treatment"></div>
           <div class="body">
             <h3>Body Scrub Massage</h3>
             <p class="meta">50 minutes</p>
             <div class="price" data-krw="90000" data-vat>₩90,000</div>
-            <p class="meta">A efficient blend of traditional exfoliation and massage.</p>
+            <p class="meta">An efficient blend of traditional exfoliation and massage.</p>
           </div>
         </article>
 
-        <article class="card">
+        <article id="body-scrub" class="card">
           <div class="media"><img loading="lazy" decoding="async" src="assets/images/pkg-body-scrub.jpg" alt="Body Scrub Package - Essential Korean Seshin experience"></div>
           <div class="body">
             <h3>Body Scrub</h3>
@@ -98,23 +106,24 @@
       <h2>Which ritual is right?</h2>
       <div class="scroll hair" style="margin-top:40px; background: #fff;">
         <table>
+          <caption class="sr-only">What is included in each package</caption>
           <thead>
             <tr>
-              <th>Included Services</th>
-              <th class="best">Insadong SPA<br><small>₩150k</small></th>
-              <th>Massage Pkg<br><small>₩100k</small></th>
-              <th>Scrub &amp; Mass.<br><small>₩90k</small></th>
-              <th>Scrub Pkg<br><small>₩70k</small></th>
+              <th scope="col">Included Services</th>
+              <th scope="col" class="best">Insadong SPA<br><small>₩150k</small></th>
+              <th scope="col">Massage<br><small>₩100k</small></th>
+              <th scope="col">Scrub &amp; Massage<br><small>₩90k</small></th>
+              <th scope="col">Body Scrub<br><small>₩70k</small></th>
             </tr>
           </thead>
           <tbody>
-            <tr><td>Entry Fee (Baths &amp; Saunas)</td><td class="best">●</td><td>●</td><td>●</td><td>●</td></tr>
-            <tr><td>Facial Pack (Cucumber/Aloe)</td><td class="best">●</td><td>●</td><td>●</td><td>●</td></tr>
-            <tr><td>Traditional Body Scrub</td><td class="best">●</td><td>-</td><td>●</td><td>●</td></tr>
-            <tr><td>Shampoo Service</td><td class="best">●</td><td>-</td><td>●</td><td>●</td></tr>
-            <tr><td>Back Massage</td><td class="best">●</td><td>●</td><td>●</td><td>-</td></tr>
-            <tr><td>Foot &amp; Leg Massage</td><td class="best">●</td><td>●</td><td>-</td><td>-</td></tr>
-            <tr><td>Facial Massage</td><td class="best">●</td><td>●</td><td>-</td><td>-</td></tr>
+            <tr><th scope="row">Entry Fee (Baths &amp; Saunas)</th><td class="best"><span aria-hidden="true">●</span><span class="sr-only">Included</span></td><td><span aria-hidden="true">●</span><span class="sr-only">Included</span></td><td><span aria-hidden="true">●</span><span class="sr-only">Included</span></td><td><span aria-hidden="true">●</span><span class="sr-only">Included</span></td></tr>
+            <tr><th scope="row">Facial Pack (Cucumber/Aloe)</th><td class="best"><span aria-hidden="true">●</span><span class="sr-only">Included</span></td><td><span aria-hidden="true">●</span><span class="sr-only">Included</span></td><td><span aria-hidden="true">●</span><span class="sr-only">Included</span></td><td><span aria-hidden="true">●</span><span class="sr-only">Included</span></td></tr>
+            <tr><th scope="row">Traditional Body Scrub</th><td class="best"><span aria-hidden="true">●</span><span class="sr-only">Included</span></td><td><span aria-hidden="true">–</span><span class="sr-only">Not included</span></td><td><span aria-hidden="true">●</span><span class="sr-only">Included</span></td><td><span aria-hidden="true">●</span><span class="sr-only">Included</span></td></tr>
+            <tr><th scope="row">Shampoo Service</th><td class="best"><span aria-hidden="true">●</span><span class="sr-only">Included</span></td><td><span aria-hidden="true">–</span><span class="sr-only">Not included</span></td><td><span aria-hidden="true">●</span><span class="sr-only">Included</span></td><td><span aria-hidden="true">●</span><span class="sr-only">Included</span></td></tr>
+            <tr><th scope="row">Back Massage</th><td class="best"><span aria-hidden="true">●</span><span class="sr-only">Included</span></td><td><span aria-hidden="true">●</span><span class="sr-only">Included</span></td><td><span aria-hidden="true">●</span><span class="sr-only">Included</span></td><td><span aria-hidden="true">–</span><span class="sr-only">Not included</span></td></tr>
+            <tr><th scope="row">Foot &amp; Leg Massage</th><td class="best"><span aria-hidden="true">●</span><span class="sr-only">Included</span></td><td><span aria-hidden="true">●</span><span class="sr-only">Included</span></td><td><span aria-hidden="true">–</span><span class="sr-only">Not included</span></td><td><span aria-hidden="true">–</span><span class="sr-only">Not included</span></td></tr>
+            <tr><th scope="row">Facial Massage</th><td class="best"><span aria-hidden="true">●</span><span class="sr-only">Included</span></td><td><span aria-hidden="true">●</span><span class="sr-only">Included</span></td><td><span aria-hidden="true">–</span><span class="sr-only">Not included</span></td><td><span aria-hidden="true">–</span><span class="sr-only">Not included</span></td></tr>
           </tbody>
         </table>
       </div>
@@ -132,6 +141,7 @@
             <li><span>Back Massage (30 min)</span><span data-krw="40000">₩40,000</span></li>
             <li><span>Foot &amp; Leg Massage (30 min)</span><span data-krw="40000">₩40,000</span></li>
             <li><span>Facial Pack (Total 25 min)</span><span data-krw="30000">₩30,000</span></li>
+            <li><span>Facial Massage</span><span>Ask at reception</span></li>
             <li><span>Mugwort Steam Sitz (좌욕)</span><span data-krw="25000">₩25,000</span></li>
             <li><span>Cupping Therapy (부항)</span><span data-krw="25000">₩25,000</span></li>
             <li><span>Facial Peeling (얼굴 각질)</span><span data-krw="20000">₩20,000</span></li>
@@ -152,8 +162,8 @@
 
 <footer>
   <div class="wrap">
-    <h3>Insadong Spa &amp; Sauna</h3>
-    <span class="kr">인사동 한증막 · 仁寺洞汗蒸幕</span>
+    <p class="f-brand">Insadong Spa &amp; Sauna</p>
+    <span class="kr"><span lang="ko">인사동 한증막</span> · <span lang="zh-Hant">仁寺洞汗蒸幕</span></span>
     <nav class="f-nav" aria-label="Footer">
       <a href="index.html">Home</a>
       <a href="treatments.html">Treatments</a>
@@ -163,7 +173,7 @@
       <a href="visit.html">Visit</a>
     </nav>
     <p class="addr">Basement 1 (B1), World Officetel, Insadong, Seoul<br>Daily: 9:00 AM – 9:00 PM</p>
-    <a href="tel:+82-2-765-8025" class="phone-pill">📞 02-765-8025</a>
+    <a href="tel:+82-2-765-8025" class="phone-pill"><span aria-hidden="true">📞</span> 02-765-8025</a>
     <p class="paystrip">+10% VAT on credit card packages · 10-Visit Pass cash only · On-site ATM ₩4,800 fee per transaction.</p>
   </div>
 </footer>
